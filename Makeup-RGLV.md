@@ -21,5 +21,9 @@ y supervisa el rendimiento y la estabilidad.
 
 interactúa: aumenta la participación de los usuarios  
 con estadísticas enriquecidas. pruebas A/B y campañas 
-de mensajes.  
+de mensajes.
 
+KAREN R- Analista, jefe de plataforma.
+DANIELA G- Diseñador.
+SOFIA R- Coordinador, documentador.
+WENDY L- Programador. 
