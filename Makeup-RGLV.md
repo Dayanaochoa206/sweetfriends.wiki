@@ -1,7 +1,8 @@
-Karen Dayana Ochoa Rodríguez     DECIMO-10
+Karen Dayana Ochoa Rodríguez     
 Isabel Sofía ramos vera
 caren Daniela Gaviria castaño
 Wendy carolina Londoño Álvarez 
+DECIMO-10.
 
 MAKEUP RGLV
 
