@@ -1,0 +1,25 @@
+Karen Dayana Ochoa Rodríguez     DECIMO-10
+Isabel Sofía ramos vera
+caren Daniela Gaviria castaño
+Wendy carolina Londoño Álvarez 
+
+MAKEUP RGLV
+
+realizar una tienda de maquillaje online,
+donde podamos mostrar nuestros productos,
+por medio de una aplicación que vamos a crear, 
+la aplicación la crearemos en la pagina
+ Firebase la cual nos ayuda a compilar y
+ejecutar apps exitosa.
+
+compilación: acelera el desarrollo de apps con 
+una infraestructura de backend completamente 
+administrada.
+
+Lanzamiento y supervisión: Realiza lanzamientos con confianza
+y supervisa el rendimiento y la estabilidad.
+
+interactúa: aumenta la participación de los usuarios  
+con estadísticas enriquecidas. pruebas A/B y campañas 
+de mensajes.  
+
