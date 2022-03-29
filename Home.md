@@ -1,4 +1,6 @@
-Karen Dayana Ochoa Rodríguez
-10°
-Emprendimiento 
+## Integrantes
+* ### Karen Dayana Ochoa Rodríguez Cargo  
+
+**Título del proyecto**
+* Logo
 
