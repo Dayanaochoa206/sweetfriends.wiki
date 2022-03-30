@@ -1,8 +1,8 @@
 ## Integrantes
-* ### Karen Dayana Ochoa Rodríguez 
-### Isabel Sofia Ramos vera
+* ### Karen Dayana Ochoa Rodríguez: analista y jefe de plataforma
+### Isabel Sofia Ramos vera:
 ### caren Daniela Gaviria castaño: Diseñadora
-### Wendy Carolina londoño alvarez
+### Wendy Carolina londoño alvarez:
 
 
 **Título del proyecto**
