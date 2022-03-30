@@ -5,6 +5,6 @@
 ### Wendy Carolina londoño alvarez: programador 
 
 
-**Makeup**
+**MAKEUP RGLV**
 * Logo
 
