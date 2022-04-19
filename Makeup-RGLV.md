@@ -24,9 +24,7 @@ interactúa: aumenta la participación de los usuarios
 con estadísticas enriquecidas. pruebas A/B y campañas 
 de mensajes.
 
-objetivos: Dar a conocer los productos de belleza
-que tenemos para ofrecer a los clientes y satisfacer 
-con una buena calidad y un buen servicio a la hora de atender 
+
 
 KAREN R- Analista, jefe de plataforma.
 DANIELA G- Diseñador.
