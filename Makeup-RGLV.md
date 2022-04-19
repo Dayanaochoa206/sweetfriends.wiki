@@ -1,7 +1,7 @@
 Karen Dayana Ochoa Rodríguez     
-Isabel Sofía ramos vera
-caren Daniela Gaviria castaño
-Wendy carolina Londoño Álvarez 
+Isabel Sofía Ramos Vera
+Caren Daniela Gaviria Castaño
+Wendy Carolina Londoño Álvarez 
 DECIMO-10.
 
 MAKEUP RGLV
@@ -23,6 +23,10 @@ y supervisa el rendimiento y la estabilidad.
 interactúa: aumenta la participación de los usuarios  
 con estadísticas enriquecidas. pruebas A/B y campañas 
 de mensajes.
+
+objetivos: Dar a conocer los productos de belleza
+que tenemos para ofrecer a los clientes y satisfacer 
+con una buena calidad y un buen servicio a la hora de atender 
 
 KAREN R- Analista, jefe de plataforma.
 DANIELA G- Diseñador.
