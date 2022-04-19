@@ -1,5 +1,5 @@
 **MAKEUP RGLV**
-* Logo
+
 
 ## Integrantes
 * ### Karen Dayana Ochoa Rodríguez:   Analista y jefe de plataforma.
