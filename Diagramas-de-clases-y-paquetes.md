@@ -1,1 +1,1 @@
-Anexar diagramas
+![Diagrama de clases](https://github.com/Dayanaochoa206/emprendimiento/blob/main/diagrama_clases.png)
