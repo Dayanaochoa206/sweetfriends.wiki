@@ -1,0 +1,1 @@
+Se delimitara los problemas al hacer reportes del tema que trabajemos en general.
