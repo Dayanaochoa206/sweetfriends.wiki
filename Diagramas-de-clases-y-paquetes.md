@@ -1,1 +1,1 @@
-colocar diagrama de clases
+![clases](https://github.com/Dayanaochoa206/emprendimiento/blob/main/makeup%20RGLV-clases.drawio.png)
