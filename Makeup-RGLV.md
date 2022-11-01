@@ -26,6 +26,5 @@ de mensajes.
 
 
 KAREN R- Analista, jefe de plataforma.
-DANIELA G- Diseñador.
 SOFIA R- Coordinador, documentador.
-WENDY L- Programador. 
+WENDY L- Programador,diseñador. 
