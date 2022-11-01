@@ -1,6 +1,5 @@
 Karen Dayana Ochoa Rodríguez     
 Isabel Sofía Ramos Vera
-Caren Daniela Gaviria Castaño
 Wendy Carolina Londoño Álvarez 
 DECIMO-10.
 
