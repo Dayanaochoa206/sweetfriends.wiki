@@ -3,7 +3,7 @@ Isabel Sofía Ramos Vera
 Wendy Carolina Londoño Álvarez 
 DECIMO-10.
 
-MAKEUP RGLV
+MAKEUP RLV
 
 realizar una tienda de maquillaje online,
 donde podamos mostrar nuestros productos,
