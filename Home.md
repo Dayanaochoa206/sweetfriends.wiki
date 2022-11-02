@@ -3,7 +3,7 @@
 
 ## Integrantes
 * ### Karen Dayana Ochoa Rodríguez:   Analista y jefe de plataforma.
-* ### Isabel Sofia Ramos vera:        Coord
+* ### Isabel Sofia Ramos vera:        Cordinadora y diseñadora
 * ### Wendy Carolina Londoño Alvarez: Programador y administrador. .
 
 
