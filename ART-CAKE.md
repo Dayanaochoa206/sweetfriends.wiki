@@ -12,6 +12,10 @@ la aplicación la crearemos en la pagina
  Firebase la cual nos ayuda a compilar y
 ejecutar apps exitosa.
 
+También se realizaran ventas físicas, para 
+poder dar degustaciones y así dar a conocer mas la 
+calidad de nuestros productos.
+
 compilación: acelera el desarrollo de apps con 
 una infraestructura de backend completamente 
 administrada.
