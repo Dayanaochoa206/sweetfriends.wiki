@@ -14,3 +14,14 @@ Un objetivo o finalidad es una meta o fin último hacia el cual se dirigen las a
 - Comienza con una declaración de visión. Todo proyecto debe comenzar con una declaración de visión. 
 - Describe tus metas. Una vez que has definido la visión, es la hora de describir tus metas. 
 - Establece tus objetivos de proyecto. Ahora ya estás listo para desarrollar tus objetivos de proyecto.
+
+Objetivos específicos
+• Realizar una descripción y planteamiento de la problemática de salud pública en adultos
+mayores presentada en la ciudad de Bogotá.
+• Describir las acciones de innovación social del proyecto de cupcakes.
+• Enumerar una a una las etapas del modelo desing thinking aplicado al proyecto de
+emprendimiento social.
+• Establecer las estrategias de mercadeo que permitan dar a conocer la compra de los
+cupcakes por parte de los consumidores.
+• Diseñar un estudio de proyección operativa y financiera que describa y valide la
+viabilidad del proyecto de cupcakes.
