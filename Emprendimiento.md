@@ -1,5 +1,5 @@
 Karen Dayana Ochoa Rodríguez
-10°
+11°
 Emprendimiento
 emprendimiento identificamos el efecto de emprender, un verbo que hace referencia a llevar adelante una obra o un negocio. Como recuerda el Libro Blanco de la Iniciativa Emprendedora​ de ESADE, no existe una definición comúnmente aceptada de iniciativa emprendedora.
 Algunos autores la consideran una actividad relacionada con la destrucción creativa de Schumpeter, otros han puesto el énfasis en el descubrimiento de oportunidades y otros se han centrado en la creación de nuevas empresas.
