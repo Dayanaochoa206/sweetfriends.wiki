@@ -1,11 +1,11 @@
 Karen Dayana Ochoa Rodríguez     
 Isabel Sofía Ramos Vera
-Wendy Carolina Londoño Álvarez 
-DECIMO-10.
+Esteban Cardona Ospina 
+ONCE-11°
 
-MAKEUP RLV
+ART CAKE
 
-realizar una tienda de maquillaje online,
+realizar una tienda de CUPCAKES,
 donde podamos mostrar nuestros productos,
 por medio de una aplicación que vamos a crear, 
 la aplicación la crearemos en la pagina
@@ -27,4 +27,4 @@ de mensajes.
 
 KAREN R- Analista, jefe de plataforma.
 SOFIA R- Coordinador, documentador.
-WENDY L- Programador,diseñador. 
+ESTEBAN C- Programador, diseñador. 
