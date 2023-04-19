@@ -1,7 +1,7 @@
-Karen Dayana Ochoa Rodríguez     
-Isabel Sofía Ramos Vera
-Esteban Cardona Ospina 
-ONCE-11°
+## Karen Dayana Ochoa Rodríguez     
+## Isabel Sofía Ramos Vera
+## Esteban Cardona Ospina 
+## ONCE-11°
 
 ART CAKE
 
