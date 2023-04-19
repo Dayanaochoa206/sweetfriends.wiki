@@ -1,12 +1,30 @@
-Este proyecto esta orientado al sector de la belleza,
-en productos que resaltan la belleza de la mujer y el
-hombre que va en crecimiento.
+Este proyecto esta orientado al sector de la comida,
+para satisfacer las necesidades y dar un nuevo sabor 
+a las personas.
 
-El proyecto va a permitir mostrar y promocionar los productos
-de belleza.
+El proyecto va a permitir mostrar y promocionar los productos 
+para satisfacer un gusto.
 
-"De acuerdo con datos de Euromonitor Internacional, el sector de la belleza y cuidado personal es uno de los sectores más importantes y con mucho peso a nivel mundial, en nuestro país solamente se estima que podría alcanzar un valor superior a los 154,000 millones de pesos. Según los datos obtenidos la Cámara Nacional de la Industria de Productos Cosméticos de México, Canipec, el valor en ventas de la industria de belleza en nuestro país alcanza la cantidad de 9,000 millones de dólares. Posicionando el mercado mexicano en el lugar número 12 del mundo, y en Latinoamérica siendo el país con mayor consumo, con tendencias importantes de crecimiento. Se estima que en México más de 250,000 personas dependan de dicho sector. Siendo México uno de los países más importantes en la venta de productos de belleza en el mundo ha da como resultado que el consumidor pueda adquirir una amplia gama de productos y en diferentes formas de venta, ya sea de manera electrónica, tienda física, en catálogo, etc. Esto ocasiona que la demanda y la oferta sean muy variables en el sector, resultando en una compleja administración de los productos, ya que las empresas que se dedican a la venta y distribución les resulta complicado pronosticar las ventas del mercado, ocasionando disgustos de parte de los clientes. El trabajo realizado se enfoca en el diseño de un sistema de gestión de inventario en una empresa dedicada a la venta y distribución de productos de belleza. En donde se realiza un análisis ABC de la demanda que tiene la empresa con sus ventas; y a través de la información se implementan cambios en los departamentos de compras y almacén de la organización para que operen de mejor manera." 
-Tomado de: http://148.225.114.120/handle/20.500.12984/6565[07/06/2022:8:47am].
 
-Colombia no es la excepción por que cada vez hay mas demandas
- de productos de belleza orientados al maquillaje 
+Para que la innovación del proyecto de cupcakes tenga el éxito que se desea es necesario
+ser creativos, reconociendo un problema y una necesidad.
+Por lo tanto, este proyecto cuenta con los parámetros establecidos de ser un producto
+innovador ya que los cupcakes estarán elaborados a base de una serie de ingredientes los cuales
+no van a afectar la salud del público objetivo promoviendo una sana alimentación. Entre ellos
+están: harina integral de trigo, el uso de la Stevia que es un edulcorante natural no-calórico, al
+igual que el uso de productos agropecuarios como hortalizas y frutas producidas en la zona rural
+de Bogotá, lácteos, derivados cárnicos bajos en grasa. Sumado a esta idea está el producir
+cupcakes sabor salado para momentos y ocasiones de acompañamiento de entrada en almuerzos y
+pasabocas en reuniones sociales. Esta es una clara innovación ya que en el mercado no es
+común encontrar pastelitos elaborados a base de ahuyama, calabaza, zanahoria, cupcakes de pollo
+con verduras por lo que se convierte en un producto innovador cubriendo la necesidad de un
+mercado que quiere seguir degustando pastelitos deliciosos y exquisitos.
+
+La pertinencia del proyecto de elaboración de cupcakes, está dada en la medida en que los
+objetivos del proyecto propuestos respondan coherentemente con las necesidades de una
+población afectada, mujeres cabeza de hogar de la localidad de San Cristóbal al sur de Bogotá
+que padecen la segregación y la exclusión de género, con pocas o mínimas oportunidades
+laborales que les permitan la generación de ingresos para sus familias, una vida digna y un
+proyecto de vida autosostenible y sustentable en el tiempo. 
+
+
