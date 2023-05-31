@@ -3,8 +3,7 @@
 2. Permitir el ingreso a los distintos usuarios del sistema 
 3. Consultar los productos de comida
 4. Realizar pedidos en linea 
-5. Registrar productos
-6. Mostrar productos de belleza en promociones.
+5. Registrar productos.
 7. Registrar tiendas que venden productos de cupkes 
 Cómo redactar un objetivo
 Comienza con una declaración de visión. Todo proyecto debe comenzar con una declaración de visión. 
