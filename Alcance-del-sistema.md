@@ -8,12 +8,11 @@ El sistema va a permitir:
 3. Registrar usuarios.
 
 4. Promocionar productos.
-
-5. Buena disposición.
   
-6. Ser reconocido nacionalmente. 
+5. Ser reconocido nacionalmente. 
 
-7. Innovar la calidad del producto.
+6. Innovar la calidad del producto.
 
+7.Ingreso de distintos tipos de usuarios
 
 
