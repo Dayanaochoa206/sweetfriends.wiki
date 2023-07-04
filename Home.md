@@ -3,7 +3,7 @@
 
 ## Integrantes
 * ### Karen Dayana Ochoa Rodríguez:   Analista y jefe de plataforma.
-* ### Isabel Sofia Ramos vera:        Coordinadora y diseñadora
+* ### Isabel Sofia Ramos Vera:        Coordinadora y diseñadora
 * ### Esteban Cardona Ospina:         Programador y administrador
 
 
