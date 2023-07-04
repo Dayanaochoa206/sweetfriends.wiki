@@ -1,7 +1,8 @@
 Colocar alcance
 El sistema va a permitir:
 
-1.Permitir el ingreso de distintos usuarios al sistema.
+1. Permitir el ingreso de distintos usuarios al sistema.
+
 2. Mostrar los productos disponibles.
 
 3. Registrar usuarios.
@@ -12,6 +13,6 @@ El sistema va a permitir:
 
 6. Innovar la calidad del producto.
 
-7.Ingreso de distintos tipos de usuarios
+7. Ingreso de distintos tipos de usuarios
 
 
