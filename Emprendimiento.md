@@ -1,5 +1,7 @@
 Karen Dayana Ochoa Rodríguez
+
 Isabel Sofia Ramos Vera
+
 Esteban Cardona Ospina
 11°.
 Emprendimiento
