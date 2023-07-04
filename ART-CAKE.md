@@ -5,7 +5,7 @@
 
 ART CAKE
 
-realizar una tienda de CUPCAKES,
+Realizar una tienda de CUPCAKES,
 donde podamos mostrar nuestros productos,
 por medio de una aplicación que vamos a crear, 
 la aplicación la crearemos en la pagina
@@ -30,5 +30,7 @@ de mensajes.
 
 
 KAREN R- Analista, jefe de plataforma.
+
 SOFIA R- Coordinador, documentador.
+
 ESTEBAN C- Programador, diseñador. 
