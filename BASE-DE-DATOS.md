@@ -1,3 +1,4 @@
 ### Modelo de entidad de relación 
 
-![image](https://github.com/Dayanaochoa206/ARTCAKE/assets/97982003/9f4e7182-0967-42e5-8637-1e2ffa40c14f)
+![Captura de pantalla (2)](https://github.com/Dayanaochoa206/ARTCAKE/assets/97982003/33c5567a-0228-42bf-aac6-e18ab86e871c)
+
