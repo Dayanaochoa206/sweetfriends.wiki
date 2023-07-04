@@ -2,12 +2,12 @@
 
 **## General**
 
- Promocionar los productos de belleza.
+ Promocionar los productos de cupcake.
 
 ## **Específicos**
-1. Ofrecer información a los clientes sobre productos de belleza. 
-2. Satisfacer las necesidades de adquisición de productos de belleza de acuerdo a las necesidades.
-3. Brindar comodidad a cada persona que usa y adquiere nuestros productos
+1. Ofrecer información a los clientes sobre el producto de cupcake. 
+2. Satisfacer las necesidades de adquisición de productos de acuerdo a las necesidades.
+3. Brindar comodidad a cada persona que prueva y adquiere nuestros productos
 
 Un objetivo o finalidad es una meta o fin último hacia el cual se dirigen las acciones o las operaciones de algún proyecto específico. Todo lo que hacemos tiene un fin, un sentido final adonde queremos llegar, que es la sumatoria de los pasos dados para alcanzarlo.
 - Cómo redactar un objetivo
@@ -16,8 +16,7 @@ Un objetivo o finalidad es una meta o fin último hacia el cual se dirigen las a
 - Establece tus objetivos de proyecto. Ahora ya estás listo para desarrollar tus objetivos de proyecto.
 
 Objetivos específicos
-• Realizar una descripción y planteamiento de la problemática de salud pública en adultos
-mayores presentada en la ciudad de Bogotá.
+• Realizar una descripción y planteamiento del sabor y calidad del cupcake.
 • Describir las acciones de innovación social del proyecto de cupcakes.
 • Enumerar una a una las etapas del modelo desing thinking aplicado al proyecto de
 emprendimiento social.
