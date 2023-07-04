@@ -16,10 +16,8 @@ se refiere a la capacidad de una persona para hacer un esfuerzo adicional por al
 
 Ideas de negocios
 
-Diseño web.
-
-Fotografía.
-
-Redes sociales.
+<p>Diseño web.</p>
+<p>Fotografía.</p>
+<p>Redes sociales.</p>
 
 ***
