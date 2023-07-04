@@ -15,7 +15,6 @@ En definitiva, un emprendimiento es cualquier actividad nueva que hace una perso
 se refiere a la capacidad de una persona para hacer un esfuerzo adicional por alcanzar una meta u objetivo, término que después fue aplicado a empresarios que fueron innovadores o agregaban valor a un producto o proceso ya existente, lo que hoy ha derivado en el concepto de emprendimiento actual.
 
 Ideas de negocios
-
 <p>Diseño web.</p>
 <p>Fotografía.</p>
 <p>Redes sociales.</p>
