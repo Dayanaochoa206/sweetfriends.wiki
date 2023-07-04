@@ -13,6 +13,6 @@ El sistema va a permitir:
 
 6. Innovar la calidad del producto.
 
-7. Ingreso de distintos tipos de usuarios
+7. Ingreso de distintos tipos de usuarios.
 
 
