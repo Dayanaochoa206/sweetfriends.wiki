@@ -23,7 +23,7 @@ administrada.
 Lanzamiento y supervisión: Realiza lanzamientos con confianza
 y supervisa el rendimiento y la estabilidad.
 
-interactúa: aumenta la participación de los usuarios  
+Interactúa: aumenta la participación de los usuarios  
 con estadísticas enriquecidas. pruebas A/B y campañas 
 de mensajes.
 
