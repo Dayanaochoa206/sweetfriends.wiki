@@ -1,7 +1,7 @@
 ## Factor productivo
 <p>Los recursos que van a ser utilizados en el proceso de producción de los cupcakes, están
 representados en:</p>
-Tierra: Instalaciones local donde serán elaborados los cupcakes.
+<p>Tierra: Instalaciones local donde serán elaborados los cupcakes.</p>
 Recursos naturales: El recurso del agua y minerales (sal), harina de avena, harina integral
 de trigo, el uso de la Stevia que es un edulcorante natural no-calórico, al igual que el uso de
 productos agropecuarios como hortalizas y frutas producidas en la zona rural de Bogotá,
