@@ -11,6 +11,7 @@ diferentes actividades realizadas por mujeres cabeza de hogar.
 Factor capital: Corresponde a aquellos utensilios usados para la elaboración de los
 cupcakes entre ellos encontramos: Horno a gas semiindustrial, batidora, tamizador, cuencos, balanza o peso, bandeja para hornear, rejillas para enfriar, cápsulas, manga pastelera, espátula,
 lengua de silicona, cucharas y tazas medidoras, cuchara de helado, descorazonador.
+
 ## Factor tecnológico
 En el proceso de elaboración y producción de cupcakes se deberá
 tener en cuenta la logística a implementar en dicha producción desde el cálculo de las cantidades
