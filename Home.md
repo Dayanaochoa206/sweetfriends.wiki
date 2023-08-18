@@ -1,4 +1,5 @@
 # **ART CAKE**
+Un pedaso de dulzura en cualquier momento y en cualquier lugar.
 ![](https://github.com/Dayanaochoa206/ARTCAKE/blob/main/LOGO%20CUPCAKE.png)
 
 ## Integrantes
