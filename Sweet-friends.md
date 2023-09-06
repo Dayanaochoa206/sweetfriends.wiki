@@ -1,6 +1,8 @@
 ## Karen Dayana Ochoa Rodríguez     
 ## Isabel Sofía Ramos Vera
 ## Esteban Cardona Ospina 
+## Ana Sofia Ospina Manco
+## Wendy carolina Londoño Alvarez
 ## ONCE-11°
 
 Sweet friends 
