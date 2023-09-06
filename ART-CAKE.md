@@ -3,7 +3,7 @@
 ## Esteban Cardona Ospina 
 ## ONCE-11°
 
-ART CAKE
+Sweet friends 
 
 Realizar una tienda de CUPCAKES,
 donde podamos mostrar nuestros productos,
