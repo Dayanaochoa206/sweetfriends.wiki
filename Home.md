@@ -1,5 +1,5 @@
 # **Sweet Friends**
-![](https://github.com/Dayanaochoa206/ARTCAKE/blob/main/LOGO%20CUPCAKE.png)
+
 # Slogan:
 # **Un pedazo de dulzura en cualquier momento y en cualquier lugar**
 ## Integrantes
