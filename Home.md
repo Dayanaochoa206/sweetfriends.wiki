@@ -7,7 +7,7 @@
 * ### Isabel Sofia Ramos Vera:        Coordinadora y diseñadora.
 * ### Esteban Cardona Ospina:       Programador .
 * ### Ana Sofia Ospina:        Administradora.
-* ### Wendy Carolina Londoño:      Analista .
+
 
 
 
